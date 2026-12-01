@@ -1,0 +1,11 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+*.db
+*.sqlite
+*.sqlite3
+wwwroot/uploads/
+appsettings.Local.json
